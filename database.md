@@ -32,3 +32,6 @@ Da die Ergebnisse aus dem Mapping nach Variante 1 nicht nachgepflegt wurden, umf
 * alle großen Studiengänge des Fachbereichs Wirtschaft (Wirtschaftsinformatik und Betriebswirtschaftslehre, jeweils Bachelor und Master)
 * Studiengang Informatik Bachelor des Fachbereichs Informatik und Medien, der jedoch massive Überschneidungen mit zwei weiteren Bachelorstudiengängen hat (Applied Computer Science und Medizininformatik), sodass auch hierzu bereits Daten vorliegen.
 * > [Datendump zum 25.07.2020](../blob/master/dataPrep/DataDumps/RelaunchJuly20_ModCat_2020-07-25_18-31-45.nq.gz)
+
+***
+Zurück zu [Entwicklung des RDF-Datenschemas](https://github.com/bmake/modcat-prototyp/wiki)
