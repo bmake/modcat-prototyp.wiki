@@ -13,8 +13,11 @@ Die Modulbeschreibungsdaten liegen an der Hochschule in gering strukturierter un
 * > [Modulkatalog Informatik Bachelor](../blob/master/dataPrep/SourceData/MHB_BSc_Informatik_SPO2018.pdf)
 
 Es musste also ein Weg gefunden werden, diese Daten mit vertretbarem Aufwand in RDF zu überführen. Dafür wurden drei verschiedene Wege erprobt und evaluiert:
+
 **Variante 1.** Entwicklung eines Python-Skripts auf Basis der re-Bibliothek (Regular Expression).
+
 **Variante 2.** Entwicklung eines Mapping-Tools auf Basis von Excel-Funktionen und Makros.
+
 **Variante 3.** Kombination beider Verfahren.
 
 Wegen der Heterogenität und der hohen Anforderungen an die Zieldatenstruktur, wie sie im Datenschema konzipiert wurde, kann davon ausgegangen werden, dass eine vollautomatische Transformation mit einem nicht darstellbaren Aufwand verbunden wäre. Die Varianten 1 und 2 konnten letztlich nur ca. 60 % der gewünschten Struktur fehlerfrei umsetzen, bei zugleich hohem Entwicklungsaufwand und erheblichem Anpassungs-/Änderungsaufwand für jeden einzelnen Modulkatalog. Zugleich erwies sich Variante 2 als schwer wartbar. Für die weitere Arbeit ist demnach eine Kombination dieser Verfahren (also Variante 3) zu präferieren, die allerdings auch manuelle Nachbesserungen erfordert. Letztere erfolgten mit Hilfe der Code-Analyse und -Modifikationsfunktionen von Notepad++. 
