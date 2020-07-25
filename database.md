@@ -12,7 +12,7 @@ Die Modulbeschreibungsdaten liegen an der Hochschule in gering strukturierter un
 * > [Modulkatalog Maschinenbau Bachelor](../blob/master/dataPrep/SourceData/180726_Modulkatalog_Maschinenbau.pdf)
 * > [Modulkatalog Informatik Bachelor](../blob/master/dataPrep/SourceData/MHB_BSc_Informatik_SPO2018.pdf)
 
-Es muss also ein Weg gefunden werden, diese Daten mit vertretbarem Aufwand in RDF zu überführen. Dafür wurden drei verschiedene Wege erprobt und evaluiert:
+Es musste also ein Weg gefunden werden, diese Daten mit vertretbarem Aufwand in RDF zu überführen. Dafür wurden drei verschiedene Wege erprobt und evaluiert:
 1. Entwicklung eines Python-Skripts auf Basis der re-Bibliothek (Regular Expression).
 2. Entwicklung eines Mapping-Tools auf Basis von Excel-Funktionen und Makros.
 3. Kombination beider Verfahren.
