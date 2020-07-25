@@ -7,7 +7,12 @@ Schließlich fiel die Entscheidung auf [Apache Jena Fuseki](https://jena.apache.
 
 Für die erste Spike Solution wurden die Daten für fünf ausgewählte Module aus dem Studiengang Wirtschaftsinformatik Bachelor manuell generiert und in die Datenbank geladen. Die Beschränkung auf wenige Module begrenzte den manuellen Aufwand und schuf zugleich eine sinnvoll auswertbare Datenbasis. Die manuelle Ausführung dieser Aufgabe sorgte für vielfältige Erkenntnisse und Korrekturen am Datenschema.
 
-Die Modulbeschreibungsdaten liegen an der Hochschule in gering strukturierter und heterogener Form vor. Die Heterogenität resultiert nicht nur aus unterschiedlichen Fachkulturen in den drei Fachbereichen, sondern setzt sich vielfach auch innerhalb des Modulkatalogs eines einzelnen Studiengangs fort. Es muss also ein Weg gefunden werden, diese Daten mit vertretbarem Aufwand in RDF zu überführen. Dafür wurden drei verschiedene Wege beschritten:
+Die Modulbeschreibungsdaten liegen an der Hochschule in gering strukturierter und heterogener Form vor. Die Heterogenität resultiert nicht nur aus unterschiedlichen Fachkulturen in den drei Fachbereichen, sondern setzt sich vielfach auch innerhalb des Modulkatalogs eines einzelnen Studiengangs fort. Beispielhaft seien aus jedem der drei Fachbereiche je ein aktuell gültiger Modulkatalog verlinkt:
+* > [Modulkatalog Wirtschaftsinformatik Bachelor](../blob/master/dataPrep/SourceData/WI_BA_Modulkatalog-2020_05_25.pdf)
+* > [Modulkatalog Maschinenbau Bachelor](../blob/master/dataPrep/SourceData/180726_Modulkatalog_Maschinenbau.pdf)
+* > [Modulkatalog Informatik Bachelor](../blob/master/dataPrep/SourceData/MHB_BSc_Informatik_SPO2018.pdf)
+
+Es muss also ein Weg gefunden werden, diese Daten mit vertretbarem Aufwand in RDF zu überführen. Dafür wurden drei verschiedene Wege beschritten:
 1. Entwicklung eines Python-Skripts auf Basis der re-Bibliothek (Regular Expression).
 2. Entwicklung eines Mapping-Tools auf Basis von Excel-Funktionen und Makros.
 3. Kombination beider Verfahren.
