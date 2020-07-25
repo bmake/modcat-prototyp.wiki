@@ -15,4 +15,4 @@ Ausgangspunkt waren die Modulbeschreibungen im eigenen Studiengang: Bachelor Wir
 
 ***
 
-Weiter zu [Aufsetzen der Datenbank](/database)
+Weiter zu [Aufsetzen der Datenbank](https://github.com/bmake/modcat-prototyp/wiki/database)
