@@ -1,3 +1,6 @@
+Zurück zu [Aufsetzen der Datenbank](https://github.com/bmake/modcat-prototyp/wiki/database)
+
+***
 ### Erläuterungen zu den Python-Skripten
 **mhb_split.py**
 Bevor dieses Skript angewandt werden kann, muss der Modulkatalog (das Modulhandbuch) in ein reines Textformat überführt werden. Es ist zu klären, ob es einen eindeutigen String gibt, der den Beginn einer neuen Modulbeschreibung ankündigt. In dem hier verwendeten Dokument ist es der String `Modulbezeichnung: `. Ziel ist, das Text-Dokument in einzelne Modulbeschreibungen zu zerlegen.
