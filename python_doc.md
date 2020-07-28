@@ -30,7 +30,7 @@ Anschließend wird ein zunächst leeres Dateiobjekt mit dem erzeugten Namen (und
 
 `    file = open(fileName + ".txt","w")`
 
-In dieses Dateiobjekt wird jetzt das i-te Element aus der Liste `modDescrSeq` geschrieben. Um ggf. unnötige Zeichen am Beginn und am Ende des Strings zu elminieren, kommt die String-Funktion strip() zum Einsatz:
+In dieses Dateiobjekt wird jetzt das i-te Element aus der Liste `modDescrSeq` geschrieben. Um ggf. unnötige Zeichen am Beginn und am Ende des Strings zu elminieren, kommt die String-Funktion `strip()` zum Einsatz:
 
 `    file.write(modDescrSeq[i].strip())`
 
