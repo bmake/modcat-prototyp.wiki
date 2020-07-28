@@ -1,3 +1,7 @@
+Zurück zu [Entwicklung des RDF-Datenschemas](https://github.com/bmake/modcat-prototyp/wiki)
+
+***
+
 ### Aufsetzen der Datenbank
 Im Projekt wurde mit verschiedenen RDF-Datenbanken und damit verbundenen Technologien experimentiert. In der Anfangsphase wurde [OntoWiki](http://ontowiki.net/) genutzt, um ein einfaches Editieren und Browsen in der Datenbank zu unterstützen. OntoWiki basiert auf einer (inzwischen veralteten Version einer) [Virtuoso](https://virtuoso.openlinksw.com/)-Datenbank, die keine [SPARQL-1.1](https://www.w3.org/TR/sparql11-query/)-Abfragen erlaubt. 
 
