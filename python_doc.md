@@ -12,7 +12,7 @@ Auf das Dateiobjekt `mhb_file` wird die Funktion `read()` angewandt und damit de
 
 `mhb_file.close()`
 
-Nun soll der String in Teilstrings für die einzelnen Module zerschnitten werden. Dafür wird die String-Funktion `split()` auf den String mhb_gesamt angewandt. Der Deliminator `Modulbezeichnung: ` wird als Argument übergeben. Da für jede Modulbeschreibung eine eigene Datei angelegt werden soll, wird keine maximale Anzahl an Teilen (Argument `maxsplit`) angegeben.
+Nun soll der String in Teilstrings für die einzelnen Module zerschnitten werden. Dafür wird die String-Funktion `split()` auf den String `mhb_gesamt` angewandt. Der Deliminator `Modulbezeichnung: ` wird als Argument übergeben. Da für jede Modulbeschreibung eine eigene Datei angelegt werden soll, wird keine maximale Anzahl an Teilen (Argument `maxsplit`) angegeben.
 
 `modDescrSeq = mhb_gesamt.split("Modulbezeichnung:  ")`
 
@@ -26,7 +26,7 @@ Zunächst wird eine Variable für den i-ten Dateinamen generiert:
 
 `    fileName = "ModDescr_" + str(i)`
 
-Anschließend wird ein zunächst leeres Dateiobjekt mit dem erzeugten Namen (und dem Zusatz .txt) erzeugt und im Schreibmodus geöffnet. Dafür sorgt das Argument `"w"`.
+Anschließend wird ein zunächst leeres Dateiobjekt mit dem erzeugten Namen (und dem Zusatz `".txt"`) erzeugt und im Schreibmodus geöffnet. Dafür sorgt das Argument `"w"`.
 
 `    file = open(fileName + ".txt","w")`
 
