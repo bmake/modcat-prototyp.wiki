@@ -29,7 +29,7 @@ Wegen der Heterogenität und der hohen Anforderungen an die Zieldatenstruktur, w
 Beispielhafte Mapping-Tools:
 * > **Variante 1** in Anwendung auf eine Modulbeschreibung des Studiengangs Maschinenbau Bachelor: [Python-Skript](../blob/master/dataPrep/InitialMapping/regx_V3.py), [Ergebnisdokument](../blob/master/dataPrep/InitialMapping/ResultTTL_Team2_V2.pdf)
 * > **Variante 2** anwendbar auf Modulbeschreibungen des Studiengangs Wirtschaftsinformatik Bachelor: [Excel mit Funktionen und Makros](../blob/master/dataPrep/InitialMapping/ModulCat_onto_ttl-transform.xlsm)
-* > **Variante 3** in Anwendung auf den Modulkatalog des Studiengangs Informatik Bachelor: [Python-Skript zur Aufspaltung des Modulkatalogs in einzelne Modulbeschreibungen](../blob/master/dataPrep/InitialMapping/split_mhb.py), [Python-Skript zur Datenextraktion aus den Modulbeschreibungen](../blob/master/dataPrep/InitialMapping/modDescrToData.py) - eine ausführliche Dokumentation der Python-Skripte findet sich auf der nächsten Wiki-Seite
+* > **Variante 3** in Anwendung auf den Modulkatalog des Studiengangs Informatik Bachelor: [Python-Skript zur Aufspaltung des Modulkatalogs in einzelne Modulbeschreibungen](../blob/master/dataPrep/InitialMapping/split_mhb.py), [Python-Skript zur Datenextraktion aus den Modulbeschreibungen](../blob/master/dataPrep/InitialMapping/modDescrToData.py) - eine ausführliche [Dokumentation der Python-Skripte](https://github.com/bmake/modcat-prototyp/wiki/python_doc) findet sich auf der nächsten Wiki-Seite
 
 ### Datenbasis für den Prototypen
 Da die Ergebnisse aus dem Mapping nach Variante 1 nicht nachgepflegt wurden, umfasst der Prototyp insgesamt fünf Modulkataloge aus zwei Fachbereichen:
@@ -38,4 +38,6 @@ Da die Ergebnisse aus dem Mapping nach Variante 1 nicht nachgepflegt wurden, umf
 * > [Datendump zum 25.07.2020](../blob/master/dataPrep/DataDumps/RelaunchJuly20_ModCat_2020-07-25_18-31-45.nq.gz)
 
 ***
-Zurück zu [Entwicklung des RDF-Datenschemas](https://github.com/bmake/modcat-prototyp/wiki)
+***
+
+Weiter zu [Erläuterungen zu den Python-Skripten](https://github.com/bmake/modcat-prototyp/wiki/python_doc)
