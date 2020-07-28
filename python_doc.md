@@ -2,7 +2,7 @@ Zurück zu [Aufsetzen der Datenbank](https://github.com/bmake/modcat-prototyp/wi
 
 ***
 ### Erläuterungen zu den Python-Skripten
-**mhb_split.py**
+**[mhb_split.py](../blob/master/dataPrep/InitialMapping/split_mhb.py)**
 Bevor dieses Skript angewandt werden kann, muss der Modulkatalog (das Modulhandbuch) in ein reines Textformat überführt werden. Es ist zu klären, ob es einen eindeutigen String gibt, der den Beginn einer neuen Modulbeschreibung ankündigt. In dem hier verwendeten Dokument ist es der String `Modulbezeichnung: `. Ziel ist, das Text-Dokument in einzelne Modulbeschreibungen zu zerlegen.
 
 `mhb_file = open("mhb_gesamt.txt","r",encoding="utf8")`
@@ -39,4 +39,4 @@ In dieses Dateiobjekt wird jetzt das i-te Element aus der Liste `modDescrSeq` ge
 
 Mit den abschließenden Statements `file.close()` und `i += 1` wird das im i-ten Durchlauf erzeugte Dateiobjekt geschlossen und der Iterationsindex um 1 hochgezählt. Im konkreten Anwendugnsfall (Modulhandbuch des Studiengangs Informatik Bachelor) wurden 72 Textdateien erzeugt.
 
-Das zweite Python-Skript `mhb_toRDF.py` ist noch nicht ausgereift und wird noch überarbeitet. Im aktuellen Stadium unterstützt es nur das Parsen der jeweiligen Modulcharakteristika aus den einzelnen Modulbeschreibungstexten und das Zusammenstellen zu Feature-Listen. Es kann genutzt werden, um diese Zusammenstellungen sukzessive auszugeben. Die zu erfassenden Feature-Abschnitte befinden sich jeweils am Anfang der Texte, da die Features nach ihrer Abfolge im Text geparst und nach erfolgreichem Parsen jeweils vom Anfang des Textes abgeschnitten werden. Bevor diese Listen in `Excel` mit Verkettungs- und Logikfunktionen weiterverarbeitet werden können, empfiehlt sich eine Vorverarbeitung in `Notepad++`. In diesem Tool können Harmonisierungen sehr flexibel mit einfachen oder auch RegEx-basierten Suchen-und-Ersetzen-Funktionen vorgenommen werden. Das mindert die ggf. sonst notwendige Nacharbeit.
+Das zweite Python-Skript **[modDescrToData.py](../blob/master/dataPrep/InitialMapping/modDescrToData.py)** ist noch nicht ausgereift und wird noch überarbeitet. Im aktuellen Stadium unterstützt es nur das Parsen der jeweiligen Modulcharakteristika aus den einzelnen Modulbeschreibungstexten und das Zusammenstellen zu Feature-Listen. Es kann genutzt werden, um diese Zusammenstellungen sukzessive auszugeben. Die zu erfassenden Feature-Abschnitte befinden sich jeweils am Anfang der Texte, da die Features nach ihrer Abfolge im Text geparst und nach erfolgreichem Parsen jeweils vom Anfang des Textes abgeschnitten werden. Bevor diese Listen in `Excel` mit Verkettungs- und Logikfunktionen weiterverarbeitet werden können, empfiehlt sich eine Vorverarbeitung in `Notepad++`. In diesem Tool können Harmonisierungen sehr flexibel mit einfachen oder auch RegEx-basierten Suchen-und-Ersetzen-Funktionen vorgenommen werden. Das mindert die ggf. sonst notwendige Nacharbeit.
