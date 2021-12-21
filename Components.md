@@ -6,7 +6,7 @@ Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Comp
 
 **Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
 
-## Browsen.vue
+## Browsing.vue
 Übergeordnete Component für die Browsing Feature.
 
 ## Dokumentieren.vue
