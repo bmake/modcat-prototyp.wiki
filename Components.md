@@ -16,7 +16,7 @@ Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Comp
 Diese Component steuert das Routing zu den wesentlichen Features des MVPs. (Alter Header ist noch enthalten).
 
 ## queries.js
-Beinhaltet zentralisiert die wesentlichen SPARQL Queries der Anwendung. Weitere Queries innerhalb der Components im ../components Ordner
+Beinhaltet zentralisiert die wesentlichen SPARQL Queries der Anwendung. Weitere Queries innerhalb der Components im ../components Ordner. (Organisation der Queries bestimmen - Zentral in der queries.js oder in den Components/Features.)
 
 ### Erstellte aber noch ungenutzte Components
 NavGraph.vue, Report.vue, Search.vue
