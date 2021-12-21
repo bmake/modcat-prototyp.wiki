@@ -1,7 +1,7 @@
 # Im Ordner src/views/
 ## Starter.vue
 
-Übergeordnete Component für das gesamte Browsing feature. Aktuell beinhaltet die Component noch den alten Header. In der Component werden die Rollen festgelegt. (Studiengangsleitung und Lehrende)
+Übergeordnete Component für das gesamte Editing feature. Aktuell beinhaltet die Component noch den alten Header. In der Component werden die Rollen festgelegt. (Studiengangsleitung und Lehrende)
 Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Component erstellt.
 
 **Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
