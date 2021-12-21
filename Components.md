@@ -118,13 +118,12 @@ Veraltet aus dem Template - **entfernen**.
 ## SVGGraph.vue
 Erweiterung der SVGGraphTHB.vue Component. Wurde commitet um die Literaturfunktion über den Graphen anzusteuern und zu highlighten. ../../assets/THBgraphMod.svg
 
-??? wo ist die D3 Bibliothek ???
+Script wird im ../public index.html über <script src="https://d3js.org/d3.v5.min.js"></script> ausgeführt.
 
 ## SVGGraphTHB.vue
 SVG handler Component. In der Component wird durch die d3 Library die SVG (../../assets/THBgraphMod.svg) dynamisch entwickelt. Highlighting und Routing an Formularfelder Einstellungen im Rahmen des Editings.
 
-Imports
-??? wo ist die D3 Bibliothek ???
+Script wird im ../public index.html über <script src="https://d3js.org/d3.v5.min.js"></script> ausgeführt.
 
 ## Select.vue
 Die Select.vue steuert die Studiengangs- und daran gekoppelten Modulauswahl. Module können nur im Nachgang an der Studiengangsauswahl ausgewählt werden.
