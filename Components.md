@@ -1,3 +1,30 @@
+# Im Ordner src/views/
+## Starter.vue
+
+Übergeordnete Component für das gesamte Browsing feature. Aktuell beinhaltet die Component noch den alten Header. In der Component werden die Rollen festgelegt. (Studiengangsleitung und Lehrende)
+Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Component erstellt.
+
+**Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
+
+## Browsen.vue
+Übergeordnete Component für die Browsing Feature.
+
+## Dokumentieren.vue
+Übergeordnete Component für das Dokumentieren Feature.
+
+## Navigation.vue
+Diese Component steuert das Routing zu den wesentlichen Features des MVPs. (Alter Header ist noch enthalten).
+
+## queries.js
+Beinhaltet zentralisiert die wesentlichen SPARQL Queries der Anwendung. Weitere Queries innerhalb der Components im ../components Ordner
+
+### Erstellte aber noch ungenutzte Components
+NavGraph.vue, Report.vue, Search.vue
+
+### Alte Components aus dem Theme (zu entfernen)
+Index.vue, Landing.vue, Login.vue, Profile.vue, 
+
+# Im Ordner src/views/components
 ## AutorSelectionPopUp.vue
 
 Die Componente steuert das Modal zur Auswahl von Autoren für das Literaturmodul.
