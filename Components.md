@@ -2,50 +2,113 @@
 
 Die Componente steuert das Modal zur Auswahl von Autoren für das Literaturmodul.
 
+**Keine Imports.**
+
 ## BasicElementsSection.vue
 
-Veraltet aus dem Template - entfernen.
+Veraltet aus dem Template - **entfernen**.
+
+**Imports aus ../src/compnents:**
+Pagination.vue
+Slider.vue
+Badge.vue
+
+## BrowsingHeader.vue
+Header für eine einheitliche Darstellung der gesamten Anwendung. Component wird in die Starter.vue hineingeladen. 
+
+**Keine Imports.**
 
 ## FormBasicData.vue
 
 Übergeordnetes Formular zum Updaten von Modulinformationen (Rahmendaten) Sicht über Oberknoten Modul. 
+Hier wird die Rolle abgefangen und je nach Rolle die Formularfelder des Übergeordneten Knotenpunktes eingeblendet. Je nach Rolle werden einzelne Formularfelder disabled, wenn die Studiengangsleitung nicht ausgewählt wurde.
+
+TODO: Queries Dokumentieren (UPDATE Query und SELECT Query)
+
+**Imports**
+Axios
+jsPDF
+loadsh
 
 ## FormDynamic.vue
 
 Component um die Fähigkeit einzubinden Formularfelder dynamisch hinzuzufügen. 
 
+Keine Imports
+
 ## FormLiterature.vue
 
-## FormLiteratureDOI.vue
+Übergeordente Component für das Literatur Feature. Fasst die Components DOI, ISBN und Manual zusammen.
+Sammelt die Daten je nach Abfrage (DOI, ISBN) und fügt die Literatur dem Modul hinzu.
+Sehr viel Datenmodellierung. Sollte auch weiterhin Dokumentiert werden. 
 
-## FormLiteratureISBN.vue
+**Imports**
+FormLiteratureDOI 
+FormLiteratureISBN
+FormLiteratureManual
+Sortable
+Axios
 
-## FormLiteratureManual.vue
+### FormLiteratureDOI.vue
+Bestandteil von FormLiterature.vue. Spricht die DOI API an und gibt eine Ausgabe zur angefragten DOI
+
+### FormLiteratureISBN.vue
+Bestandteil von FormLiterature.vue. Spricht die DOI API an und gibt eine Ausgabe zur angefragten ISBN
+
+### FormLiteratureManual.vue
+Manuelles hinzufügen einer Literatur Quelle für das Modul. Umfasst die Datenfelder für die individuellen Informationen.
 
 ## FormMethods.vue
+Dynamische Formularfelder des Knotenpunktes der Methodik. Steuert die Lehr und Lernmethoden eines Moduls und den Gesamtworkload. Es können mehrere Methoden und Workloads hinzugefügt werden.
+
+**Imports**
+Axios
 
 ## FormOutcomes.vue
+Hier werden die Formularfelder der Didaktik gepflegt. Es können mehrere Lernegebnisse, Inhaltselemente und Prüfungsleistungen hinzugefügt werden.
+
+**Imports**
+Axios
 
 ## FormTeachers.vue
+Leere Component
 
 ## JavascriptComponentsSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## NavPillsSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## NavigationSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## NewModulePopUp.vue
+Formular und Update für ein neues Modul, welches für ein Studiengang angelegt werden soll. 
 
 ## NotificationsSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## SVGGraph.vue
+Erweiterung der SVGGraphTHB.vue Component. Wurde commitet um die Literaturfunktion über den Graphen anzusteuern und zu highlighten. ../../assets/THBgraphMod.svg
+
+??? wo ist die D3 Bibliothek ???
 
 ## SVGGraphTHB.vue
+SVG handler Component. In der Component wird durch die d3 Library die SVG (../../assets/THBgraphMod.svg) dynamisch entwickelt. Highlighting und Routing an Formularfelder Einstellungen im Rahmen des Editings.
+
+Imports
+??? wo ist die D3 Bibliothek ???
 
 ## Select.vue
+Die Select.vue steuert die Studiengangs- und daran gekoppelten Modulauswahl. Module können nur im Nachgang an der Studiengangsauswahl ausgewählt werden.
+
+TODO: Post Query dokumentieren.
 
 ## SmallNavigationSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## TabsSection.vue
+Veraltet aus dem Template - **entfernen**.
 
 ## TypographyImagesSection.vue
+Veraltet aus dem Template - **entfernen**.
