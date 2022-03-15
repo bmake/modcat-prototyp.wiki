@@ -37,26 +37,26 @@ Subpage der Detailseite Modulbeschreibung, wo Informationen zu den Rahmendaten m
 **Imports:**
 Axios
 
-##ModuleLiterature.vue
+## ModuleLiterature.vue
 Subpage der Detailseite Modulbeschreibung, wo provisorisch einige Daten zur bisher eingelesenen Literatur angezeigt werden.
 
 **Imports:**
 Axios
 Accordion.vue
 
-##ModuleMethod.vue
+## ModuleMethod.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Methodik mit einer entsprechenden query abgefragt und präsentiert werden.
 
 **Imports:**
 Axios
 
-##ModuleOutcome.vue
+## ModuleOutcome.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Didaktik mit einer entsprechenden query abgefragt und angezeigt werden.
 
 Imports:**
 Axios
 
-##ModuleOverview.vue
+## ModuleOverview.vue
 Standart-Subpage der Detailseite Modulbeschreibung, wo eine Vorschau auf einige Informationen und ein Überblick zu den anderen Subpages gegeben wird.
 
 **Imports:**
