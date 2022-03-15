@@ -7,7 +7,7 @@ Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Comp
 **Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
 
 ## Browsing.vue
-Übergeordnete Component für die Browsing Feature.
+Übergeordnete Component für die Browsing Feature. Verlinkt die Unterpunkte Search, NavGraph, Filter und Report.
 
 ## Dokumentieren.vue
 Übergeordnete Component für das Dokumentieren Feature.
@@ -28,10 +28,45 @@ Index.vue, Landing.vue, Login.vue, Profile.vue,
 ## Accordion.vue
 
 Hilfs-Komponente für die simple Darstellung von Literatureinträgen auf der entsprechenden Subpage. Nach: [Accordion](https://medium.com/notonlycss/how-to-build-an-accordion-component-in-vue-js-570ee594404c). Teil der Übergangslösung für Literatur.
+
 **Keine Imports.**
 
 ## ModuleBase.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zu den Rahmendaten mit einer entsprechenden query abgefragt und angezeigt werden. Die Fachbereiche Wirtschaft und Informatik werden mit unterschiedlichen Punkten angezeigt.
+
+**Imports:**
+Axios
+
+##ModuleLiterature.vue
+Subpage der Detailseite Modulbeschreibung, wo provisorisch einige Daten zur bisher eingelesenen Literatur angezeigt werden.
+
+**Imports:**
+Axios
+Accordion.vue
+
+##ModuleMethod.vue
+Subpage der Detailseite Modulbeschreibung, wo Informationen zur Methodik mit einer entsprechenden query abgefragt und präsentiert werden.
+
+**Imports:**
+Axios
+
+##ModuleOutcome.vue
+Subpage der Detailseite Modulbeschreibung, wo Informationen zur Didaktik mit einer entsprechenden query abgefragt und angezeigt werden.
+
+Imports:**
+Axios
+
+##ModuleOverview.vue
+Standart-Subpage der Detailseite Modulbeschreibung, wo eine Vorschau auf einige Informationen und ein Überblick zu den anderen Subpages gegeben wird.
+
+**Imports:**
+Axios
+
+##NotFound.vue
+Component wohin bei fehlerhaften Routen weitergeleitet wird.
+
+**Imports:**
+BrowsingHeader.vue
 
 # Im Ordner src/views/components
 ## AutorSelectionPopUp.vue
