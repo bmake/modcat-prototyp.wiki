@@ -53,7 +53,7 @@ Axios
 ## ModuleOutcome.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Didaktik mit einer entsprechenden query abgefragt und angezeigt werden.
 
-Imports:**
+**Imports:**
 Axios
 
 ## ModuleOverview.vue
@@ -62,7 +62,7 @@ Standart-Subpage der Detailseite Modulbeschreibung, wo eine Vorschau auf einige 
 **Imports:**
 Axios
 
-##NotFound.vue
+## NotFound.vue
 Component wohin bei fehlerhaften Routen weitergeleitet wird.
 
 **Imports:**
