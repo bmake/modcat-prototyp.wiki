@@ -24,6 +24,15 @@ NavGraph.vue, Report.vue, Search.vue
 ### Alte Components aus dem Theme (zu entfernen)
 Index.vue, Landing.vue, Login.vue, Profile.vue, 
 
+# Im Ordner src/views/Browsing
+## Accordion.vue
+
+Hilfs-Komponente für die simple Darstellung von Literatureinträgen auf der entsprechenden Subpage. Nach: [Accordion](https://medium.com/notonlycss/how-to-build-an-accordion-component-in-vue-js-570ee594404c). Teil der Übergangslösung für Literatur.
+**Keine Imports.**
+
+## ModuleBase.vue
+Subpage der Detailseite Modulbeschreibung, wo Informationen zu den Rahmendaten mit einer entsprechenden query abgefragt und angezeigt werden. Die Fachbereiche Wirtschaft und Informatik werden mit unterschiedlichen Punkten angezeigt.
+
 # Im Ordner src/views/components
 ## AutorSelectionPopUp.vue
 
