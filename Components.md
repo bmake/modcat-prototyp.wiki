@@ -11,9 +11,13 @@ Component im Browsing, um Module zu suchen und zu finden. Es gibt verschiedene F
 **Imports:** axios, jspdf-autotable, BrowsingHeader, Pagination
 
 ##Modul.vue
-Component im Browsing/Detailseite. Mit dynamic routing wird der Code des Moduls (z.B. WM220) übergeben und Informationen dazu per SPARQL-query abgefragt. Im oberen Bereich werden Name, Studiengänge und Fachbereich angezeigt. Der untere Bereich zeigt per nested routing eine der fünf Subpages (Overview.vue, ModuleBase.vue, ModuleLiterature.vue, ModuleMethod.vue, ModuleOutcome.vue). Es wird mit dem Überblick (Overview.vue) begonnen, der eine Vorschau auf die einige Informationen und Inhalte der anderen Subpages bietet.
+Component im Browsing/Detailseite. Mit dynamic routing wird der Code des Moduls (z.B. WM220) übergeben und Informationen dazu per SPARQL-query abgefragt. Bei einem ungültigen Code wird zu NotFound.vue weitergeleitet.
+Im oberen Bereich werden Name, Studiengänge und Fachbereich angezeigt. Der untere Bereich zeigt per nested routing eine der fünf Subpages (Overview.vue, ModuleBase.vue, ModuleLiterature.vue, ModuleMethod.vue, ModuleOutcome.vue). Es wird mit dem Überblick (Overview.vue) begonnen, der eine Vorschau auf die einige Informationen und Inhalte der anderen Subpages bietet.
 
 **Imports:** axios, BrowsingHeader
+
+## Navigation.vue
+Diese Component steuert das Routing zu den wesentlichen Features des MVPs. (Alter Header ist noch enthalten).
 
 ## Starter.vue
 
@@ -21,10 +25,6 @@ Component im Browsing/Detailseite. Mit dynamic routing wird der Code des Moduls 
 Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Component erstellt.
 
 **Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
-
-
-## Navigation.vue
-Diese Component steuert das Routing zu den wesentlichen Features des MVPs. (Alter Header ist noch enthalten).
 
 ## queries.js
 Beinhaltet zentralisiert die wesentlichen SPARQL Queries der Anwendung. Weitere Queries innerhalb der Components im ../components Ordner. (Organisation der Queries bestimmen - Zentral in der queries.js oder in den Components/Features.)
@@ -45,39 +45,32 @@ Hilfs-Komponente für die simple Darstellung von Literatureinträgen auf der ent
 ## ModuleBase.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zu den Rahmendaten mit einer entsprechenden query abgefragt und angezeigt werden. Die Fachbereiche Wirtschaft und Informatik werden mit unterschiedlichen Punkten angezeigt.
 
-**Imports:**
-Axios
+**Imports:** Axios
 
 ## ModuleLiterature.vue
 Subpage der Detailseite Modulbeschreibung, wo provisorisch einige Daten zur bisher eingelesenen Literatur angezeigt werden.
 
-**Imports:**
-Axios
-Accordion.vue
+**Imports:** Axios, Accordion.vue
 
 ## ModuleMethod.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Methodik mit einer entsprechenden query abgefragt und präsentiert werden.
 
-**Imports:**
-Axios
+**Imports:** Axios
 
 ## ModuleOutcome.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Didaktik mit einer entsprechenden query abgefragt und angezeigt werden.
 
-**Imports:**
-Axios
+**Imports:** Axios
 
 ## ModuleOverview.vue
 Standart-Subpage der Detailseite Modulbeschreibung, wo eine Vorschau auf einige Informationen und ein Überblick zu den anderen Subpages gegeben wird.
 
-**Imports:**
-Axios
+**Imports:** Axios
 
 ## NotFound.vue
-Component wohin bei fehlerhaften Routen weitergeleitet wird.
+Component, wohin bei fehlerhaften Routen weitergeleitet wird.
 
-**Imports:**
-BrowsingHeader.vue
+**Imports:** BrowsingHeader.vue
 
 # Im Ordner src/views/components
 ## AutorSelectionPopUp.vue
@@ -90,10 +83,7 @@ Die Componente steuert das Modal zur Auswahl von Autoren für das Literaturmodul
 
 Veraltet aus dem Template - **entfernen**.
 
-**Imports aus ../src/compnents:**
-Pagination.vue
-Slider.vue
-Badge.vue
+**Imports aus ../src/compnents:** Pagination.vue, Slider.vue, Badge.vue
 
 ## BrowsingHeader.vue
 Header für eine einheitliche Darstellung der gesamten Anwendung. Component wird in die Starter.vue hineingeladen. 
@@ -107,10 +97,7 @@ Hier wird die Rolle abgefangen und je nach Rolle die Formularfelder des Übergeo
 
 TODO: Queries Dokumentieren (UPDATE Query und SELECT Query)
 
-**Imports**
-Axios
-jsPDF
-loadsh
+**Imports** Axios, jsPDF, loadsh
 
 ## FormDynamic.vue
 
@@ -124,12 +111,7 @@ Keine Imports
 Sammelt die Daten je nach Abfrage (DOI, ISBN) und fügt die Literatur dem Modul hinzu.
 Sehr viel Datenmodellierung. Sollte auch weiterhin Dokumentiert werden. 
 
-**Imports**
-FormLiteratureDOI 
-FormLiteratureISBN
-FormLiteratureManual
-Sortable
-Axios
+**Imports** FormLiteratureDOI, FormLiteratureISBN, FormLiteratureManual, Sortable, Axios
 
 ### FormLiteratureDOI.vue
 Bestandteil von FormLiterature.vue. Spricht die DOI API an und gibt eine Ausgabe zur angefragten DOI
@@ -143,14 +125,12 @@ Manuelles hinzufügen einer Literatur Quelle für das Modul. Umfasst die Datenfe
 ## FormMethods.vue
 Dynamische Formularfelder des Knotenpunktes der Methodik. Steuert die Lehr und Lernmethoden eines Moduls und den Gesamtworkload. Es können mehrere Methoden und Workloads hinzugefügt werden.
 
-**Imports**
-Axios
+**Imports** Axios
 
 ## FormOutcomes.vue
 Hier werden die Formularfelder der Didaktik gepflegt. Es können mehrere Lernegebnisse, Inhaltselemente und Prüfungsleistungen hinzugefügt werden.
 
-**Imports**
-Axios
+**Imports** Axios
 
 ## FormTeachers.vue
 Leere Component
@@ -158,16 +138,24 @@ Leere Component
 ## JavascriptComponentsSection.vue
 Veraltet aus dem Template - **entfernen**.
 
-## NavPillsSection.vue
+## NavigationSection.vue
 Veraltet aus dem Template - **entfernen**.
 
-## NavigationSection.vue
+## NavPillsSection.vue
 Veraltet aus dem Template - **entfernen**.
 
 ## NewModulePopUp.vue
 Formular und Update für ein neues Modul, welches für ein Studiengang angelegt werden soll. 
 
 ## NotificationsSection.vue
+Veraltet aus dem Template - **entfernen**.
+
+## Select.vue
+Die Select.vue steuert die Studiengangs- und daran gekoppelten Modulauswahl. Module können nur im Nachgang an der Studiengangsauswahl ausgewählt werden.
+
+TODO: Post Query dokumentieren.
+
+## SmallNavigationSection.vue
 Veraltet aus dem Template - **entfernen**.
 
 ## SVGGraph.vue
@@ -179,14 +167,6 @@ Script wird im ../public index.html über <script src="https://d3js.org/d3.v5.mi
 SVG handler Component. In der Component wird durch die d3 Library die SVG (../../assets/THBgraphMod.svg) dynamisch entwickelt. Highlighting und Routing an Formularfelder Einstellungen im Rahmen des Editings.
 
 Script wird im ../public index.html über <script src="https://d3js.org/d3.v5.min.js"></script> ausgeführt.
-
-## Select.vue
-Die Select.vue steuert die Studiengangs- und daran gekoppelten Modulauswahl. Module können nur im Nachgang an der Studiengangsauswahl ausgewählt werden.
-
-TODO: Post Query dokumentieren.
-
-## SmallNavigationSection.vue
-Veraltet aus dem Template - **entfernen**.
 
 ## TabsSection.vue
 Veraltet aus dem Template - **entfernen**.
