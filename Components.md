@@ -1,4 +1,20 @@
 # Im Ordner src/views/
+## Browsing.vue
+Übergeordnete Component für die Browsing Feature. Verlinkt die Unterpunkte Search, NavGraph, Filter und Report.
+
+## Dokumentieren.vue
+Übergeordnete Component für das Dokumentieren Feature.
+
+## Filter.vue
+Component im Browsing, um Module zu suchen und zu finden. Es gibt verschiedene Filter (Fachbereiche, Studiengang, Modultyp, Lehrperson, Lehrsprache, Kompetenzziele, Kompetenzstufe) und ein Suchfeld zur Auswahl. Die Module, welche den ausgewählten Kriterien entsprechen, werden mit Modultitel (Link zur Detailseite Modul.vue), Studiengang, Fachbereich und Lehrperson angezeigt.
+
+**Imports:** axios, jspdf-autotable, BrowsingHeader, Pagination
+
+##Modul.vue
+Component im Browsing/Detailseite. Mit dynamic routing wird der Code des Moduls (z.B. WM220) übergeben und Informationen dazu per SPARQL-query abgefragt. Im oberen Bereich werden Name, Studiengänge und Fachbereich angezeigt. Der untere Bereich zeigt per nested routing eine der fünf Subpages (Overview.vue, ModuleBase.vue, ModuleLiterature.vue, ModuleMethod.vue, ModuleOutcome.vue). Es wird mit dem Überblick (Overview.vue) begonnen, der eine Vorschau auf die einige Informationen und Inhalte der anderen Subpages bietet.
+
+**Imports:** axios, BrowsingHeader
+
 ## Starter.vue
 
 Übergeordnete Component für das gesamte Editing feature. Aktuell beinhaltet die Component noch den alten Header. In der Component werden die Rollen festgelegt. (Studiengangsleitung und Lehrende)
@@ -6,11 +22,6 @@ Das herunterladbare PDF für die Ausgabe der Modulinformationen wird in der Comp
 
 **Imports:** Select, SVGGraph, Axios, jsPDF, FormBasicData, FormMethods, FormOutcomes, FormLiterature, FormTeachers, FormDynamic, NewModulePopUp, selectQueries
 
-## Browsing.vue
-Übergeordnete Component für die Browsing Feature. Verlinkt die Unterpunkte Search, NavGraph, Filter und Report.
-
-## Dokumentieren.vue
-Übergeordnete Component für das Dokumentieren Feature.
 
 ## Navigation.vue
 Diese Component steuert das Routing zu den wesentlichen Features des MVPs. (Alter Header ist noch enthalten).
