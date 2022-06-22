@@ -1,3 +1,7 @@
+#Was sind Komponente/Components?
+ToDO
+
+
 # Im Ordner src/views/
 ## Browsing.vue
 Übergeordnete Component für die Browsing Feature. Verlinkt die Unterpunkte Search, NavGraph, Filter und Report.
