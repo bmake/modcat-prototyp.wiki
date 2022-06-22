@@ -1,4 +1,4 @@
-# Was sind Komponente/Components?
+# Was sind Komponenten/Components in Vue.js?
 ToDO
 
 
