@@ -36,8 +36,6 @@ Beinhaltet zentralisiert die wesentlichen SPARQL Queries der Anwendung. Weitere 
 ### Erstellte aber noch ungenutzte Components
 NavGraph.vue, Report.vue, Search.vue
 
-### Alte Components aus dem Theme (zu entfernen)
-Index.vue, Landing.vue, Login.vue, Profile.vue, 
 
 # Im Ordner src/views/Browsing
 ## Accordion.vue
@@ -83,12 +81,6 @@ Die Componente steuert das Modal zur Auswahl von Autoren für das Literaturmodul
 
 **Keine Imports.**
 
-## BasicElementsSection.vue
-
-Veraltet aus dem Template - **entfernen**.
-
-**Imports aus ../src/compnents:** Pagination.vue, Slider.vue, Badge.vue
-
 ## BrowsingHeader.vue
 Header für eine einheitliche Darstellung der gesamten Anwendung. Component wird in die Starter.vue hineingeladen. 
 
@@ -102,12 +94,6 @@ Hier wird die Rolle abgefangen und je nach Rolle die Formularfelder des Übergeo
 TODO: Queries Dokumentieren (UPDATE Query und SELECT Query)
 
 **Imports** Axios, jsPDF, loadsh
-
-## FormDynamic.vue
-
-Component um die Fähigkeit einzubinden Formularfelder dynamisch hinzuzufügen. 
-
-Keine Imports
 
 ## FormLiterature.vue
 
@@ -139,28 +125,13 @@ Hier werden die Formularfelder der Didaktik gepflegt. Es können mehrere Lernege
 ## FormTeachers.vue
 Leere Component
 
-## JavascriptComponentsSection.vue
-Veraltet aus dem Template - **entfernen**.
-
-## NavigationSection.vue
-Veraltet aus dem Template - **entfernen**.
-
-## NavPillsSection.vue
-Veraltet aus dem Template - **entfernen**.
-
 ## NewModulePopUp.vue
 Formular und Update für ein neues Modul, welches für ein Studiengang angelegt werden soll. 
-
-## NotificationsSection.vue
-Veraltet aus dem Template - **entfernen**.
 
 ## Select.vue
 Die Select.vue steuert die Studiengangs- und daran gekoppelten Modulauswahl. Module können nur im Nachgang an der Studiengangsauswahl ausgewählt werden.
 
 TODO: Post Query dokumentieren.
-
-## SmallNavigationSection.vue
-Veraltet aus dem Template - **entfernen**.
 
 ## SVGGraph.vue
 Erweiterung der SVGGraphTHB.vue Component. Wurde commitet um die Literaturfunktion über den Graphen anzusteuern und zu highlighten. ../../assets/THBgraphMod.svg
@@ -172,8 +143,3 @@ SVG handler Component. In der Component wird durch die d3 Library die SVG (../..
 
 Script wird im ../public index.html über <script src="https://d3js.org/d3.v5.min.js"></script> ausgeführt.
 
-## TabsSection.vue
-Veraltet aus dem Template - **entfernen**.
-
-## TypographyImagesSection.vue
-Veraltet aus dem Template - **entfernen**.
