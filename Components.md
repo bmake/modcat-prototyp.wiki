@@ -2,7 +2,7 @@
 Die hier beschriebenen Komonenten sind **Single-File Components** von Vue: A [SFC](https://vuejs.org/guide/scaling-up/sfc.html) is a special file format that allows us to encapsulate the template, logic, and styling of a Vue component in a single file.
 Hier werden die Dateien mit der Endung *.vue dokumentiert.
 ![image](https://user-images.githubusercontent.com/92161684/178294634-610d94b1-52c3-4010-8717-fceb458ae966.png)
-<img src="https://user-images.githubusercontent.com/92161684/178294634-610d94b1-52c3-4010-8717-fceb458ae966.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/92161684/178294634-610d94b1-52c3-4010-8717-fceb458ae966.png" width="569" height="337">
 
 Allgemein sind Komponenten schlecht definiert. Der Begriff wird oft und unterschiedlich verwendet. Dieses Problem wurde im Team diskutiert ([Päsentation](https://drive.google.com/drive/folders/18yGupav7yezbPiVe4XyebzG45v7bpxLe)) und beschlossen mit der obrigen Definition zu arbeiten.
 
