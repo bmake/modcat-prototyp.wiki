@@ -1,6 +1,9 @@
-# Was sind Komponenten/Components in Vue.js?
-ToDO
+# Was sind Komponenten/Components in Vue.js/in diesem Projekt?
+Die hier beschriebenen Komonenten sind **Single-File Components** von Vue: A [SFC](https://vuejs.org/guide/scaling-up/sfc.html) is a special file format that allows us to encapsulate the template, logic, and styling of a Vue component in a single file.
+Hier werden die Dateien mit der Endung *.vue dokumentiert.
+![image](https://user-images.githubusercontent.com/92161684/178294634-610d94b1-52c3-4010-8717-fceb458ae966.png)
 
+Allgemein sind Komponenten schlecht definiert. Der Begriff wird oft und unterschiedlich verwendet. Dieses Problem wurde im Team diskutiert ([Päsentation](https://drive.google.com/drive/folders/18yGupav7yezbPiVe4XyebzG45v7bpxLe)) und beschlossen mit der obrigen Definition zu arbeiten.
 
 # Im Ordner src/views/
 ## Browsing.vue
@@ -14,7 +17,7 @@ Component im Browsing, um Module zu suchen und zu finden. Es gibt verschiedene F
 
 **Imports:** axios, jspdf-autotable, BrowsingHeader, Pagination
 
-##Modul.vue
+## Modul.vue
 Component im Browsing/Detailseite. Mit dynamic routing wird der Code des Moduls (z.B. WM220) übergeben und Informationen dazu per SPARQL-query abgefragt. Bei einem ungültigen Code wird zu NotFound.vue weitergeleitet.
 Im oberen Bereich werden Name, Studiengänge und Fachbereich angezeigt. Der untere Bereich zeigt per nested routing eine der fünf Subpages (Overview.vue, ModuleBase.vue, ModuleLiterature.vue, ModuleMethod.vue, ModuleOutcome.vue). Es wird mit dem Überblick (Overview.vue) begonnen, der eine Vorschau auf die einige Informationen und Inhalte der anderen Subpages bietet.
 
