@@ -1,5 +1,5 @@
 # Was sind Komponenten/Components in Vue.js/in diesem Projekt?
-Die hier beschriebenen Komonenten sind **Single-File Components** von Vue: A [SFC](https://vuejs.org/guide/scaling-up/sfc.html) is a special file format that allows us to encapsulate the template, logic, and styling of a Vue component in a single file.
+Die hier beschriebenen Komonenten sind **Single-File Components** (SFC) von Vue: A [SFC](https://vuejs.org/guide/scaling-up/sfc.html) is a special file format that allows us to encapsulate the template, logic, and styling of a Vue component in a single file.
 Hier werden die Dateien mit der Endung *.vue dokumentiert.
 
 <img src="https://user-images.githubusercontent.com/92161684/178294634-610d94b1-52c3-4010-8717-fceb458ae966.png" width="569" height="337">
