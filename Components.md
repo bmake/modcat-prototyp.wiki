@@ -42,21 +42,15 @@ NavGraph.vue, Report.vue, Search.vue
 
 
 # Im Ordner src/views/Browsing
-## Accordion.vue
-
-Hilfs-Komponente für die simple Darstellung von Literatureinträgen auf der entsprechenden Subpage. Nach: [Accordion](https://medium.com/notonlycss/how-to-build-an-accordion-component-in-vue-js-570ee594404c). Teil der Übergangslösung für Literatur.
-
-**Keine Imports.**
-
 ## ModuleBase.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zu den Rahmendaten mit einer entsprechenden query abgefragt und angezeigt werden. Die Fachbereiche Wirtschaft und Informatik werden mit unterschiedlichen Punkten angezeigt.
 
 **Imports:** Axios
 
 ## ModuleLiterature.vue
-Subpage der Detailseite Modulbeschreibung, wo provisorisch einige Daten zur bisher eingelesenen Literatur angezeigt werden.
+Subpage der Detailseite Modulbeschreibung, wo provisorisch einige Daten zur bisher eingelesenen Literatur angezeigt werden. Anfangs werden nur die Titel der Literatureinträge angezeigt. Bei einem Klick darauf öffnet sich das Accordion und zeigt die bekannten Informationen an. Dazu wird [vue-simple-accordion](https://github.com/tkhquang/vue-simple-accordion#import) nur lokal in dieser Komponente importiert. Wenn die Accordions in weiteren Komponenten eingesetzt werden, sollte zu einem globalen Import abgeändert werden, um Redundanz zu verhindern.
 
-**Imports:** Axios, Accordion.vue
+**Imports:** Axios, vue-simple-accordion
 
 ## ModuleMethod.vue
 Subpage der Detailseite Modulbeschreibung, wo Informationen zur Methodik mit einer entsprechenden query abgefragt und präsentiert werden.
