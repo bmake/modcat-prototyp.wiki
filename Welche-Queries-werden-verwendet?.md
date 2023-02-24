@@ -1,4 +1,18 @@
-# Analyse von query.js
+# Informationen
+## Allgemein
+Der Prototyp der ModCat-Anwendung ist in den Features Browsing und Editieren bereits mit der Datenbank (Fuseki-Server, siehe Server & Datenbank unter Ressourcen bei Trello) verknüpft. Die Kommunikation findet über Axios (Abfragesprache SPARQL) und zwischen den Components statt.
+## Zukunft
+### Problem
+Durch organisches Wachstum und wechselnde Mitarbeiter ist sind die Abfragen/queries im Code verstreut. Manche befinden sich direkt in den ausführenden Components. Es existiert eine Datei (queries.js) in der einige queries als Rümpfe vorliegen. Nach Aufruf durch eine Component wird der Rumpf mit den gegebenen Parametern zu einer konkreten Abfrage (beispielsweise für ein bestimmtes Modul oder einen Studiengang) zusammengesetzt und zurückgegeben. Dies erweckt den falschen Eindruck, man könne sich dort einen Überblick von allen bisher entwickelten/umgesetzten queries machen. Oft werden ähnliche Daten benötigt, so dass mit mehreren, verstreuten, unabhängigen queries Redundanz und Mehraufwand bei der Einpflegung neuer Strukturen entsteht. Der dezentrale Ansatz macht es auch neuen Entwicklern schwerer sich zwischen und in den Components zu organisieren
+### Plan
+Es wurde beschlossen, dass alle queries auf ihre Verknüpfung mit der nutzenden Component zu prüfen. Simple queries mit wenig Verflechtung sollen in queries.js umgesetzt werden, um sie zentral zu sammeln. Dies soll eine spätere Wiederverwendung ermöglichen. Es soll jeweils das Aufwand-Nutzen-Verhältnis abgewägt werden.
+### Progress
+* Liste aller queries (siehe Trello-Karte)
+* testweise Umsetzung von queryMethod (Ordner Browsing, Component ModuleMethod) und Erstellen eine kleinen Anleitung (Trello-Karte)
+* Umsetzung weiterer queries auf dem Ordner Browsing
+
+# Analyse von queries.js
+2021 wurde versucht sich einen Überblick über bestehende Anfragen zu verschaffen. Teile davon wurden in diesem Abschnitt festgehalten. Seither (Stand 2023 Februar) gab es Veränderungen, so dass dieser Abschnitt veraltete Informationen enthalten kann.
 ## modcat-prototyp: src>views>query.js
 
 ### Parameter/Variablen:
